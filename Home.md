@@ -1,1 +1,1 @@
-Welcome to the BobbyMcNastyShow wiki!
+Welcome to the Bobby McNasty Show wiki!
